@@ -110,8 +110,6 @@ The individual workbooks in `tableau/workbooks/` open the same way.
 
 The result should have 7,378 rows and the 9 columns listed above.
 
-Use the `.tflx` file, not the `.tfl`. The `.tfl` is an early draft that only loads and pivots the four indicator files; it has no joins, no country metadata, and no output step. It also reads its inputs from absolute paths under `D:\4CSD\DataViz\DataVizD8_CourseProject\`, so it only opens cleanly from that exact location.
-
 ### Point a workbook at a new dataset
 
 If you rebuild the CSV and want a workbook to use it:
